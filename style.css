@@ -1,0 +1,31 @@
+h1{
+    text-align: center;
+    color: black;
+}
+
+body{
+    margin:0;
+    background-color:aqua;
+   
+    
+}
+.box{
+    background-color:white;
+    width: 380px;
+    height: 170px;
+    border: solid black 2px;
+    margin-top:280px;
+    display: flex;
+  
+    
+    margin-left: 510px;
+
+}
+
+.content{
+    font-size:15px;
+    text-align: left;
+    padding: 10px;
+    margin-right:50px;
+
+}
